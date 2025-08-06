@@ -1,0 +1,14 @@
+import * as React from 'react';
+export class Map extends React.Component<any> {}
+export class Layer extends React.Component<any> {}
+export class TileLayer extends React.Component<any> {}
+export class OverlayLayer extends React.Component<any> {}
+export class VectorLayer extends React.Component<any> {}
+export class Geometry extends React.Component<any> {}
+export class Circle extends React.Component<any> {}
+export class Marker extends React.Component<any> {}
+export class LineString extends React.Component<any> {}
+export class Polygon extends React.Component<any> {}
+export class MultiPoint extends React.Component<any> {}
+export class MultiLineString extends React.Component<any> {}
+export class MultiPolygon extends React.Component<any> {}
